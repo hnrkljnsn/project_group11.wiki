@@ -82,7 +82,7 @@
 * SEO 
   * Structure content with SEO in mind, using keywords appropriately in titles, headings, and meta tags. 
 
-### Footer 
+## Footer 
 
 * Content 
   * Include contact information, additional navigation links, social media links, and legal information. 
